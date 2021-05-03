@@ -61,7 +61,7 @@
   
   3.1. Operator Location
   
-    3.1.1. Press Spacebar –> Search: (MTS/IV) Mark all selected as collision
+    3.1.1. Tools Panel (Open with T key) –> MTS/IV Tab –> MTS/IV Collision Tools -> (MTS/IV) Mark all selected collision
     
   3.2. Useage
     
