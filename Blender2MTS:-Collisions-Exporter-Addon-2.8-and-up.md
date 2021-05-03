@@ -35,7 +35,7 @@
     
     2.2.2. Set the collision box's properties as you wish.
     
-    2.2.3. Scale the cube to your liking. If the x and y dimensions are not the same, the box will automatically be divided into boxes the size of whichever side is shorter.
+    2.2.3. Scale the cube to your liking. If the X and Y dimensions are not the same, the box will automatically be divided into boxes the size of whichever side is shorter.
     
           [OR]
           
@@ -57,7 +57,7 @@
           
     2.3.4. Make a new cube or duplicate the existing cube. Next click on the previous cube and go to the "Open Pos Box" object selector, and selected the newly made cube.
     
-    2.3.5. Position the new cube as you like. DON'T TOUCH THE DOOR OR COLLISION PROEPERTIES OR IT'LL BUG OUT!
+    2.3.5. Position the new cube as you like. DON'T TOUCH THE DOOR OR COLLISION PROPERTIES OR IT'LL BUG OUT!
     
     2.3.6. Click on "Export Collisions" and save the file. This will export both the collisions and doors together.
     
