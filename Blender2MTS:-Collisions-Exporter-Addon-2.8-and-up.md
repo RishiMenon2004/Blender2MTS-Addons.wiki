@@ -26,7 +26,7 @@
       
    In 2.8 and above
       
-   ![2.8+](https://i.imgur.com/DAakV2Y.png)
+   ![2.8+](https://i.imgur.com/9hGG8qZ.png)
    
   2.2. Making collisions
     
