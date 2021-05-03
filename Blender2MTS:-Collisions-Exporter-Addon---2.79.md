@@ -22,7 +22,7 @@
   
     2.1.3. Scroll down until you find the "MTS/IV Collision Properties"
       
-   ![2.79](https://i.imgur.com/oPdoLJw.png)
+   ![2.79](https://i.imgur.com/ZT8fYVj.png)
    
   2.2. Making collisions
     
