@@ -61,13 +61,13 @@
   
   3.1. Operator Location
   
-    3.1.1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Collision Tools -> (MTS/IV) Mark all selected collision
+    3.1.1. Press Spacebar –> Search: (MTS/IV) Mark all selected as collision
     
   3.2. Useage
     
     3.2.1. Select the cubes you want to use as collision or door boxes
     
-    3.2.2. Click on the operator button. This should bring a popup with two options, "Collision" and "Door".
+    3.2.2. Click on the operator search result. This should bring a popup with two options, "Collision" and "Door".
     
     3.2.3. If you want to mark the selected boxes as collision boxes, select "Collision".
            
