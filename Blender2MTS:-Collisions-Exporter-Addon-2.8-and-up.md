@@ -53,13 +53,13 @@
     
     2.3.3. Scale the cube to your liking, but make sure that the X and Y dimensions are the same.
           
-          Note: Subdivision on the door box doesn't work yet
+          Note: Subdivision on the door box doesn't work
           
-    2.3.4. Make a new cube or duplicate the existing cube. Next click on the previous cube and go to the "Open Pos Box" object selector, and selected the newly made cube.
+    2.3.4. Make a new cube or duplicate the existing cube (which we'll call cube 2). Next, click on cube 1 and go to the "Open Pos Box" object selector, and select cube 2.
     
-    2.3.5. Position the new cube as you like. DON'T TOUCH THE DOOR OR COLLISION PROPERTIES OR IT'LL BUG OUT!
+    2.3.5. Position cube 2 as you like. DON'T TOUCH THE DOOR OR COLLISION PROPERTIES OR IT'LL BUG OUT!
     
-    2.3.6. Click on "Export Collisions" and save the file. This will export both the collisions and doors together.
+    2.3.6. Click on "Export Collisions" and save the file. This will export both the doors.
     
 ## 3. Mark all selected as Collision tool
   
