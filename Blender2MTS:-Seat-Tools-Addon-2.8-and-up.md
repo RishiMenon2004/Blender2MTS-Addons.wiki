@@ -71,10 +71,7 @@
     
     4.2.1. Select the seat markers you want preview the seat position of.
 
-    4.2.2. When you click on the operator button, it tries to fit in all the objects into frame,
-           so make sure you set the view angle to something that is easy to understand what is where.
-           (You'll know what I mean when you click it. Oh and you can't change the view when you click the on the button).
-           Clicking the button will create an empty arrow object at the dismount pos of each seat object.
+    4.2.2. Clicking the operator button will create an empty arrow object at the dismount pos of each seat object. You can pan, zoom and orbit around the scene to your heart's content.
 
     4.2.3. This is a modal operator so you have to either left/right click or press esc to get out of it.
            When you press either of these keys, it will also remove all the dismount pos markers.
