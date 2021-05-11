@@ -42,7 +42,7 @@
     3.2.2. Click on the operator button. This should make an overlay with the hud panel and the instrument
      Note: If you have other instruments, it'll show a square gauge texture with "preview" over it.
 
-    3.2.3. To move the instrument you can click and drag it, or use the arrow keys. The arrow keys make it move 10 px normally, and 1px when holding shift.
+    3.2.3. To move the instrument you can click and drag it, or use the arrow keys. The arrow keys make it move 10px normally, and 1px when holding shift.
 
     3.2.4. Right clicking the instrument will being a context menu allowing to change the scale and hudX/Y.
 
