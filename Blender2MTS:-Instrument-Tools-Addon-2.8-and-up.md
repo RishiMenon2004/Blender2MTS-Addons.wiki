@@ -2,7 +2,9 @@
 
 ## 1. Installation
 
-  1.1. Installing the addon (2.8 and above)
+  1.1. Installing the addon
+
+  > NOTE: Please note that this will not work on any version below 2.8!
 
   1. Edit —> Preferences —> Add-ons
 
@@ -10,7 +12,7 @@
     
   3. Select the "Blender2MTS - Instrument Tools.zip" file and click install
 
-## 2. Using the addon (2.8 and above)
+## 2. Using the addon
   
   2.1. Making instruments
     
