@@ -2,7 +2,7 @@
 
 ## 1. Installation
 
-  1.1. Installing the addon
+  ### 1.1. Installing the addon
 
   > NOTE: Please note that this will not work on any version below 2.8!
 
@@ -14,7 +14,7 @@
 
 ## 2. Using the addon
   
-  2.1. Making instruments
+  ### 2.1. Making instruments
     
   1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Instrument Tools -> (MTS/IV) Add Instrument
 
@@ -33,11 +33,11 @@
 
 ## 3. Hud Pos Tool
 
-  3.1. Operator Location
+  ### 3.1. Operator Location
 
   1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Instrument Tools -> (MTS/IV) Instrument HudPos
 
-  3.2. Useage
+  ### 3.2. Usage
 
   1. Select the instrument object you want to edit the hudPos and hudScale.
 
@@ -52,7 +52,7 @@
 
 ## 4. Import/Export
 
-  4.1. Location
+  ### 4.1. Location
     
   There are three locations where the import and export buttons can be found:
 
@@ -60,7 +60,7 @@
   2. MTS/IV Instrument Tools Panel in the MTS/IV tab in the Numbers Panel
   3. File –> Import/Export
 
-  4.2. Import
+  ### 4.2. Import
 
   1. Clicking on the import button should open the file browser. Navigate to the vehicle json or the json exported with the addon.
   
@@ -68,7 +68,7 @@
 
   3. After you import it, the addon should create instruments in the right positions/rotations/scales with the hud setup as well.
 
-  4.3. Export
+  ### 4.3. Export
 
   1. Clicking on the export button should open the file browser. Navigate to where you want to save the file and set the name.
   
