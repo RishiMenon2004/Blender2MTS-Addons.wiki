@@ -2,77 +2,82 @@
 
 ## 1. Installation
 
-  1.1. Installing the addon (2.8 and above)
+  1.1. Installing the addon
 
-    1.1.1. Edit —> Preferences —> Add-ons
+  > NOTE: Please note that this will not work on any version below 2.8!
 
-    1.1.2. On the top of the window, click on "Install..."
+  1. Edit —> Preferences —> Add-ons
+
+  2. On the top of the window, click on "Install..."
     
-    1.1.3. Select the "mts_seat_pos_2-8X_2-9X.py" file and click install
+  3. Select the "mts_seat_pos_2-8X_2-9X.py" file and click install
 
-## 2. Using the addon (2.8 and above)
+## 2. Using the addon
   
   2.1. Navigating to the panel
     
-    2.1.1. Create an object (any solid or empty works)
+  1. Create an object (any solid or empty works)
     
-    2.1.2. Go to the "Object Properties tab"
+  2. Go to the "Object Properties tab"
       
-   In 2.8 and above
-      
-   ![2.8+](https://i.imgur.com/aP8EOoi.png)
+  ![2.8+](https://i.imgur.com/aP8EOoi.png)
   
-    2.1.3. Scroll down until you find the "MTS/IV Seat Properties"
+  3. Scroll down until you find the "MTS/IV Seat Properties"
       
-   In 2.8 and above
-      
-   ![2.8+](https://i.imgur.com/mrmZaWQ.png)
+  ![2.8+](https://i.imgur.com/mrmZaWQ.png)
 
   2.2. Making seats
     
-    2.2.1. With the object selected click on the "Seat" checkbox to set it as true. 
-           There you go! You have an object marked as a seat marker
+  1. With the object selected click on the "Seat" checkbox to set it as true. There you go! You have an object marked as a seat marker
 
-    2.2.2. Set the seat's properties and the dismount offset.
-           The offset is relative to the object, so with an object at | X:3 | Y:-10 | Z:2 |,
-           and with dismount offset as | X:1 | Y:0 | Z:0 |, the dismount position will be at | X:4 | Y:-10 | Z:2 |
+  2. Set the seat's properties and the dismount offset.
 
-    2.2.3. Click on "Export Seat Positions" and save the file.
+  3. The offset is relative to the object, To understand this, read the below table
+
+|       Name      | X |  Y  |  Z  |
+|-----------------|---|-----|-----|
+|    Object Pos   | 3 | -10 |  2  |
+| Dismount Offset | 1 |  2  | -1  |
+|   Dismount Pos  | 4 | -8  |  1  |
+
+  The exported dismount pos is a sum of each of the axis in the Object's position and the offset.
+
+> For any of the axis that uses world pos, it'll export that directly without considering it an offset.
+
+  3. Click on "Export Seat Positions" and save the file.
 
 ## 3. Seat marker array tool
 
   3.1. Operator Location
 
-    3.1.1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Seat Tools -> (MTS/IV) Seat Marker Array
+   1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Seat Tools -> (MTS/IV) Seat Marker Array
 
-  3.2. Useage
+  3.2. Usage
     
-    Note: This only creates an array on the Y axis, so make sure you create a row of seat markers in X axis.
+    NOTE: This only creates an array on the Y axis, so make sure you create a row of seat markers in X axis.
 
-    3.2.1. Select the seat marker objects you want to make an array of.
+  1. Select the seat marker objects you want to make an array of.
 
-    3.2.2. Click on the operator button. This should make a new row of seat markers.
+  2. Click on the operator button. This should make a new row of seat markers.
 
-    3.2.3. On the bottom left corner, there should be UI panel. If it is collapsed, then click on the arrow to expand it.
-           Inside the panel, you will see 2 properties:
-             • Spacing - The gap between each row
-             • Count - The number of rows
+  3. On the bottom left corner, there is a UI panel. If collapsed, then click on the arrow to expand it.
+     - Inside the panel, you will see 2 properties:
+       * Spacing - The gap between each row
+       * Count - The number of rows
 
-    3.2.4. Adjust the properties to your liking. And that's it!
+   4. Adjust the properties to your liking. And that's it!
 
 
 ## 4. Dismount position preview tool
 
   4.1. Operator Location
 
-    4.1.1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Seat Tools -> (MTS/IV) Seat DismountPos Preview
+  1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Seat Tools -> (MTS/IV) Seat DismountPos Preview
 
-  4.2. Useage
+  4.2. Usage
     
-    4.2.1. Select the seat markers you want preview the seat position of.
+  1. Select the seat markers you want preview the seat position of.
 
-    4.2.2. Clicking the operator button will create an empty arrow object at the dismount pos of each seat object. You can pan, zoom and orbit around the scene to your heart's content.
+  2. Clicking the operator button will create an empty arrow object at the dismount pos of each seat object. You can pan, zoom and orbit around the scene to your heart's content.
 
-    4.2.3. This is a modal operator so you have to either left/right click or press esc to get out of it.
-           When you press either of these keys, it will also remove all the dismount pos markers.
-           (Again, you'll see what I mean when you use it.)
+  3. This is a modal operator so you have to either left/right click or press esc to get out of it. When you press either of these keys, it will also remove all the dismountPos markers.
