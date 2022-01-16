@@ -2,7 +2,7 @@
 
 ## 1. Installation
   
-  1.1. Installing the addon
+  ### 1.1. Installing the addon
 
   > NOTE: Please note that this will not work on any version above 2.79! 
   
@@ -14,7 +14,7 @@
 
 ## 2. Using the addon
   
-  2.1. Navigating to the panel
+  ### 2.1. Navigating to the panel
     
   1. Create a cube
     
@@ -26,7 +26,7 @@
       
    ![2.79](https://i.imgur.com/ZT8fYVj.png)
    
-  2.2. Making collisions
+  ### 2.2. Making collisions
     
   1. With the cube selected click on the "Collision" checkbox, in the "Collision Box Properties" sub-panel, to set it as true. 
     There you go! You have a cube marked as a collision box
@@ -43,7 +43,7 @@
     
   5. Click on "Export Collisions" and save the file (I hope you know what to do after this)
     
-  2.3. Making doors
+  ### 2.3. Making doors
   
   1. With the cube selected click on the "Door" checkbox, in the "Door Collision Properties" sub-panel, to set it as true. Now you have a cube marked as a door box
     
@@ -61,11 +61,11 @@
     
 ## 3. Mark all selected as Collision tool
   
-  3.1. Operator Location
+  ### 3.1. Operator Location
   
   1. Tools Panel (Open with T key) –> MTS/IV Tab –> MTS/IV Collision Tools -> (MTS/IV) Mark all selected collision
     
-  3.2. Usage
+  ### 3.2. Usage
     
   1. Select the cubes you want to use as collision or door boxes
     
