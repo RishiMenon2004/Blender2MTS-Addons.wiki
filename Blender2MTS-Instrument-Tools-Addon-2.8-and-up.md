@@ -1,43 +1,42 @@
-# Instructions:
+# Blender2MTS - Instrument Tools
 
-## 1. Installation
+## Installation
 
-  ### 1.1. Installing the addon
+> NOTE: Please note that this addon will not work on any version below 2.8!
 
-  > NOTE: Please note that this will not work on any version below 2.8!
+1. Edit -> Preferences -> Add-ons
 
-  1. Edit —> Preferences —> Add-ons
+2. On the top of the window, click on "Install..."
 
-  2. On the top of the window, click on "Install..."
-    
-  3. Select the "Blender2MTS - Instrument Tools.zip" file and click install
+3. Select the "Blender2MTS - Instrument Tools.zip" file and click install
 
-## 2. Using the addon
+## Using the addon
   
-  ### 2.1. Making instruments
-    
-  1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Instrument Tools -> (MTS/IV) Add Instrument
+### Making instruments
 
-  2. This should add a vertical plane to the scene at 0, 0, 0.
-           Position it, scale it, rotate it, but never apply the transformations, and don't go to edit mode ever!
-           
-  3. Adjust the hudPos and hudScale using the panel in Properties Panel –> Object Properties –> MTS/IV Instrument Properties
+1. Numbers Panel (Open with N key) -> MTS/IV Tab -> MTS/IV Instrument Tools -> (MTS/IV) Add Instrument
 
-  > Object Properties tab
-      
-   ![2.8+](https://i.imgur.com/aP8EOoi.png)
+2. This should add a vertical plane to the scene at 0, 0, 0.
 
-  > MTS/IV Instrument Properties
+> Position it, scale it, rotate it, but never apply the transformations, and don't go to edit mode ever!
 
-   ![2.8+](https://i.imgur.com/wTjYlNu.png)
+3. Adjust the hudPos and hudScale using the panel in Properties Panel -> Object Properties -> MTS/IV Instrument Properties
 
-## 3. Hud Pos Tool
+> Object Properties tab
 
-  ### 3.1. Operator Location
+![2.8+](https://i.imgur.com/aP8EOoi.png)
 
-  1. Numbers Panel (Open with N key) –> MTS/IV Tab –> MTS/IV Instrument Tools -> (MTS/IV) Instrument HudPos
+> MTS/IV Instrument Properties
 
-  ### 3.2. Usage
+![2.8+](https://i.imgur.com/wTjYlNu.png)
+
+### Hud Pos Tool
+
+#### Operator Location
+
+  1. Numbers Panel (Open with N key) -> MTS/IV Tab -> MTS/IV Instrument Tools -> (MTS/IV) Instrument HudPos
+
+#### Usage
 
   1. Select the instrument object you want to edit the hudPos and hudScale.
 
@@ -50,25 +49,23 @@
 
   5. To save the changes, press spacebar or esc.
 
-## 4. Import/Export
+## Importing and Exporting JSONs
 
-  ### 4.1. Location
-    
   There are three locations where the import and export buttons can be found:
 
-  1. MTS/IV Instrument Properties Panel in the Properties Panel
-  2. MTS/IV Instrument Tools Panel in the MTS/IV tab in the Numbers Panel
-  3. File –> Import/Export
+  1. "MTS/IV Instrument Properties" Panel in the Properties Panel
+  2. "MTS/IV Instrument Tools" Panel in the "MTS/IV" tab in the Numbers Panel
+  3. File -> Import/Export -> "MTS/IV Instruments"
 
-  ### 4.2. Import
+### Import
 
-  1. Clicking on the import button should open the file browser. Navigate to the vehicle json or the json exported with the addon.
+  1. This opens up the file browser. Navigate to the the json you want to import. This json must include the instruments.
   
   2. Click on "Import Instruments" or hit enter.
 
   3. After you import it, the addon should create instruments in the right positions/rotations/scales with the hud setup as well.
 
-  ### 4.3. Export
+### Export
 
   1. Clicking on the export button should open the file browser. Navigate to where you want to save the file and set the name.
   
