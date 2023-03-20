@@ -67,7 +67,7 @@ There are three locations where the import and export buttons can be found:
 
 * Properties Panel -> Object Properties -> `MTS/IV Instrument Properties` -> `Import/Export Instruments`
 
-    ![Instrument  Properties][object-properties]
+    ![InstrumentProperties][object-properties]
 
 ### Import
 
@@ -75,11 +75,11 @@ There are three locations where the import and export buttons can be found:
   
   2. Click on "Import Instruments" or hit enter.
 
-  3. This will create instruments with the provided transforms and  HUD positions.
+  3. This will create instruments with the provided transforms and HUD positions.
 
 ### Export
 
-  1. Clicking on the export button will open the file browser. Navigate to the save location and enter the file  name.
+  1. Clicking on the export button will open the file browser. Navigate to the save location and enter the filename.
   
   2. Click on "Export Instruments" or hit enter.
 
