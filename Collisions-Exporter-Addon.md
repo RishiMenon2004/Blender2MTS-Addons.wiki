@@ -24,7 +24,7 @@ Create a cube
 
 ### Making Collision Groups
 
-Go to Properties Panel -> Scene Properties -> `MTS/IV Instrument Properties`
+Go to Properties Panel -> Scene Properties -> `MTS/IV Collision Groups`
 
 ![Collision Groups Panel][scene-properties]
 
@@ -44,20 +44,19 @@ Use the various input boxes to adjust the collision box properties.
 
 After this there are two ways to set the sizing of the collision box(s).
 
-
 Scale the cube to your liking.
-
-![Automatic Subdivision][auto-subdivision]
 
 If the X and Y dimensions are not the same, the box will automatically be divided into boxes the size of whichever side is shorter.
 
-[OR]
+![Automatic Subdivision][auto-subdivision]
 
-![Manual Subdivision][manual-subdivision]
+[OR]
 
 Scale the cube to cover the area you want.
 
 Set the subdivision width and height to divide the cube into multiple collision boxes, of the provided height and/or width, that span the covered area.
+
+![Manual Subdivision][manual-subdivision]
 
 If you want the boxes to be on a diagonal, rotate the cube in the desired direction **IN OBJECT MODE (NOT EDIT MODE)**
 
