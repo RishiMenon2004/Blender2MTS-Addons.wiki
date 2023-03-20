@@ -79,17 +79,17 @@ There are three locations where the import and export buttons can be found:
 
 ### Import
 
-  1. This opens up the file browser. Navigate to the the json you want to import. This json must include the `instruments` section.
+  1. This opens up the file browser. Navigate to the the json you want to import. This json must include the `collisionGroups` section.
   
-  2. Click on "Import Instruments" or hit enter.
+  2. Click on "Import Collisions" or hit enter.
 
-  3. This will create instruments with the provided transforms and  HUD positions.
+  3. This will create collision groups and collision boxes with the provided transforms and  HUD positions.
 
 ### Export
 
-  1. Clicking on the export button will open the file browser. Navigate to the save location and enter the file  name.
+  1. Clicking on the export button will open the file browser. Navigate to the save location and enter the file name.
   
-  2. Click on "Export Instruments" or hit enter.
+  2. Click on "Export Collisions" or hit enter.
 
 <!-- Images -->
 [scene-properties]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_collisions_exporter/scene_properties.png
