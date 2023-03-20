@@ -8,7 +8,6 @@ There are differences between the python api between blender version, and so any
 And that difference makes it difficult and redundant to keep up both versions, so for future addons I'll be developing for 2.8 and above, only keeping the collision box addon cross compatible between version.
 
 # Quick Links
-- [[Collision Box Exporter 2.79|Blender2MTS Collisions Exporter Addon 2.79]]
-- [[Collision Box Exporter 2.8+|Blender2MTS Collisions Exporter Addon 2.8 and up]]
-- [[Seat Tools|Blender2MTS Instrument Tools Addon 2.8 and up]]
-- [[Instrument Tools|Blender2MTS Seat Tools Addon 2.8 and up]]
+- [[Collision Groups Exporter: 2.8+|Collisions Exporter Addon: Blender 2.8]]
+- [[Instrument Tools|Instrument Tools Addon: Blender 2.8]]
+- [[Seat Tools|Blender2MTS Seat Tools Addon 2.8 and up]]
