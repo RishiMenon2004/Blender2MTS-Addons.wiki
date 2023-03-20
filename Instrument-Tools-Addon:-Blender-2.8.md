@@ -16,7 +16,7 @@
 
 Numbers Panel (Open with N key) -> `MTS/IV Tab` -> `MTS/IV Instrument Tools` -> `(MTS/IV) Add Instrument`
 
-![Intrument Tools Panel](/wiki_images/mts_instruments_pos/instrument_tools.png)
+![Instrument Tools Panel][instrument-tools]
 
 This should add a vertical plane to the scene at the world origin.
 
@@ -26,7 +26,7 @@ This should add a vertical plane to the scene at the world origin.
 
 Adjust the hudPos and hudScale using the panel in Properties Panel -> Object Properties -> `MTS/IV Instrument Properties`
 
-![Intrument Properties Panel](/wiki_images/mts_instruments_pos/object_properties.png)
+![Intrument Properties Panel][object-properties]
 
 ### Hud Pos Tool
 
@@ -34,11 +34,11 @@ Adjust the hudPos and hudScale using the panel in Properties Panel -> Object Pro
 
 Numbers Panel (Open with N key) -> `MTS/IV Tab` -> `MTS/IV Instrument Tools` -> `(MTS/IV) Instrument HudPos`
 
-![Intrument Tools Panel](/wiki_images/mts_instruments_pos/instrument_tools.png)
+![Intrument Tools Panel][instrument-tools]
 
 #### Usage
 
-![HUDPos Tool](/wiki_images/mts_instruments_pos/hudpos_tool.png)
+![HUDPos Tool][hudpos-tool]
 
 1. Select the instrument object you want to edit.
 
@@ -49,7 +49,7 @@ Numbers Panel (Open with N key) -> `MTS/IV Tab` -> `MTS/IV Instrument Tools` -> 
 3. To move the instrument click and drag it or use the arrow keys. The arrow keys moves the instrument by `10px` and `1px` while holding the `shift` key.
 4. Right clicking the instrument brings up a context menu, with input boxes to change the HUD positions and scale.
 
-    ![HUDPos Tool](/wiki_images/mts_instruments_pos/hudpos_context_menu.png)
+    ![HUDPos Tool][hudpos-context-menu]
 
 5. To save the changes, click on the button with the checkmark. To revert or cancel the changes click on the button with the cross.
 
@@ -59,15 +59,15 @@ There are three locations where the import and export buttons can be found:
 
 * File -> Import/Export -> `MTS/IV Instruments (.json)`
 
-    ![HUDPos Tool](/wiki_images/mts_instruments_pos/hudpos_context_menu.png)
+    ![HUDPos Tool][hudpos-context-menu]
 
 * Numbers Panel (Open with N key) -> `MTS/IV Tab` -> `MTS/IV Instrument Tools` -> `Import/Export Instruments`
 
-    ![HUDPos Tool](/wiki_images/mts_instruments_pos/instrument_tools.png)
+    ![HUDPos Tool][instrument-tools]
 
 * Properties Panel -> Object Properties -> `MTS/IV Instrument Properties` -> `Import/Export Instruments`
 
-    ![HUDPos Tool](/wiki_images/mts_instruments_pos/object_properties.png)
+    ![HUDPos Tool][object-properties]
 
 ### Import
 
@@ -82,3 +82,8 @@ There are three locations where the import and export buttons can be found:
   1. Clicking on the export button will open the file browser. Navigate to the save location and enter the file  name.
   
   2. Click on "Export Instruments" or hit enter.
+
+[instrument-tools]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/instrument_tools.png
+[object-properties]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/object_properties.png
+[hudpos-tool]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/hudpos_tool.png
+[hudpos-context-menu]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/hudpos_context_menu.png
