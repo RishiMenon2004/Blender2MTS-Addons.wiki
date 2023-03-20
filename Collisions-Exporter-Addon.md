@@ -82,7 +82,7 @@ There are three locations where the import and export buttons can be found:
   
   2. Click on "Import Collisions" or hit enter.
 
-  3. This will create collision groups and collision boxes with the provided transforms and  HUD positions.
+  3. This will create collision groups and collision boxes with the provided transforms and HUD positions.
 
 ### Export
 
