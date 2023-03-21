@@ -1,12 +1,14 @@
-# Introduction
+# Blender2MTS - Blender Addonds
+
+![Social Banner](https://raw.githubusercontent.com/RishiMenon2004/Blender2MTS-Addons/main/wiki_images/social_banner.png)
 
 This is the Blender2MTS Addons wiki.
 
 This will help you get started using the addons that are available here.
 
-There are differences between the python api between blender version, and so any addons that work with 2.79 won't work with 2.8 (these addons work with any version above 2.8, including 2.9 and 3.0) and vice versa.
+All the updated addons only work with version 2.8+ of Blender. This is because the Blender scripting API has slight differences. This makes addons neither backwards nor forwards compatible between 2.79 and 2.8.
 
-And that difference makes it difficult and redundant to keep up both versions, so for future addons I'll be developing for 2.8 and above, only keeping the collision box addon cross compatible between version.
+And this makes it difficult and redundant to keep up both versions, so for future addons I'll be developing only for 2.8 and above.
 
 ## Quick Links
 
