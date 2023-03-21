@@ -1,4 +1,4 @@
-# Blender2MTS - Collission Groups Exporter
+# Blender2MTS - Collision Groups Exporter
 
 ## Installation
 
