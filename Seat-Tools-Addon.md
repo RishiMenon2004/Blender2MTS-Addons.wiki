@@ -100,7 +100,7 @@ There are three locations where the export buttons can be found:
 [seat-tools]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/seat_tools.png
 [object-properties]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/object_properties.png
 [dismount-offset]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/dismount_offset.png
-[dismount-position]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/dismount_positon.png
+[dismount-position]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/dismount_position.png
 [seat-array-tool]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/seat-array-tool.png
 [dismountpos-tool]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/dismountpos_tool.png
 [import-export]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_seat_tools/import_export.png
