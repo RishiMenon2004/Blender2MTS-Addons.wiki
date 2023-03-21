@@ -26,13 +26,10 @@ Move the object to where you want your seat slot to be placed. And in the same p
 
 Dismount Position is calculated as an offset from the object's origin, unless `Use World Space` is enabled.
 
-Using Offset
+| Using Offset                        | Using World Space                       |
+|---                                  |---                                      |
+| ![Dismount Offset][dismount-offset] | ![Dismount Position][dismount-position] |
 
-![Dismount Offset][dismount-offset]
-
-Using World Space
-
-![Dismount Position][dismount-position]
   
 ### Seat Array Tool
 

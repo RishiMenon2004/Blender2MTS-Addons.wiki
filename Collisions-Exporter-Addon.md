@@ -46,17 +46,10 @@ After this there are two ways to set the sizing of the collision box(s).
 
 Scale the cube to your liking.
 
-If the X and Y dimensions are not the same, the box will automatically be divided into boxes the size of whichever side is shorter.
-
-![Automatic Subdivision][auto-subdivision]
-
-[OR]
-
-Scale the cube to cover the area you want.
-
-Set the subdivision width and height to divide the cube into multiple collision boxes, of the provided height and/or width, that span the covered area.
-
-![Manual Subdivision][manual-subdivision]
+| Automatic Subdivision                                                                                                               | Manual Subdivision                                                                                                                                                                                 |
+|---                                                                                                                                  |---                                                                                                                                                                                                 |
+| If the X and Y dimensions are not the same, the box will automatically be divided into boxes the size of whichever side is shorter. | Scale the cube to cover the area you want. Set the subdivision width and height to divide the cube into multiple collision boxes, of the provided height and/or width, that span the covered area. |
+| ![Automatic Subdivision][auto-subdivision]                                                                                          | ![Manual Subdivision][manual-subdivision]                                                                                                                                                          |
 
 If you want the boxes to be on a diagonal, rotate the cube in the desired direction **IN OBJECT MODE (NOT EDIT MODE)**
 
