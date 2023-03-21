@@ -30,7 +30,6 @@ Dismount Position is calculated as an offset from the object's origin, unless `U
 |---                                  |---                                      |
 | ![Dismount Offset][dismount-offset] | ![Dismount Position][dismount-position] |
 
-  
 ### Seat Array Tool
 
 #### Operator Location - Seat Array Tool
