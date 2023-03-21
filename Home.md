@@ -1,4 +1,5 @@
 # Introduction
+
 This is the Blender2MTS Addons wiki.
 
 This will help you get started using the addons that are available here.
@@ -7,7 +8,8 @@ There are differences between the python api between blender version, and so any
 
 And that difference makes it difficult and redundant to keep up both versions, so for future addons I'll be developing for 2.8 and above, only keeping the collision box addon cross compatible between version.
 
-# Quick Links
+## Quick Links
+
 - [[Collision Groups Exporter|Collisions Exporter Addon]]
 - [[Instrument Tools|Instrument Tools Addon]]
-- [[Seat Tools|Blender2MTS Seat Tools Addon 2.8 and up]]
+- [[Seat Tools|Seat Tools Addon]]
