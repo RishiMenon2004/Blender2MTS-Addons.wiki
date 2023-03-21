@@ -84,8 +84,8 @@ There are three locations where the import and export buttons can be found:
   2. Click on "Export Instruments" or hit enter.
 
 <!-- Images -->
-[instrument-tools]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/instrument_tools.png
-[object-properties]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/object_properties.png
-[hudpos-tool]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/hudpos_tool.png
-[hudpos-context-menu]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/hudpos_context_menu.png
-[import-export]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_pos/import_export.png
+[instrument-tools]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_tools/instrument_tools.png
+[object-properties]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_tools/object_properties.png
+[hudpos-tool]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_tools/hudpos_tool.png
+[hudpos-context-menu]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_tools/hudpos_context_menu.png
+[import-export]: https://github.com/RishiMenon2004/Blender2MTS-Addons/blob/main/wiki_images/mts_instruments_tools/import_export.png
